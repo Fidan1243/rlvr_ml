@@ -1,0 +1,80 @@
+(base) PS D:\RLVR> & "C:\ProgramData\anaconda3\envs\ml\python.exe" -X utf8 -B -u rlvr_lab.py train
+W1201 11:01:06.694000 19752 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1201 11:01:09.518000 13924 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 311/311 [00:00<00:00, 538.02it/s]
+{'group': 1, 'id': 'train-01', 'rewards': '0 0 1 0', 'mean_reward': 0.25, 'mean_tokens': 151.75, 'loss': -0.5773888826370239, 'grad_norm': 28.713642120361328, 'optimizer_updates': 1, 'elapsed_seconds': 7.83}
+{'group': 2, 'id': 'train-02', 'rewards': '1 1 0 1', 'mean_reward': 0.75, 'mean_tokens': 147.0, 'loss': -1.2978460788726807, 'grad_norm': 32.50775146484375, 'optimizer_updates': 2, 'elapsed_seconds': 14.11}
+{'group': 3, 'id': 'train-03', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 139.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 2, 'elapsed_seconds': 20.72}
+{'group': 4, 'id': 'train-04', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 136.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 2, 'elapsed_seconds': 26.31}
+{'group': 5, 'id': 'train-05', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 152.0, 'loss': None, 'grad_norm': None, 'optimizer_updates': 2, 'elapsed_seconds': 32.62}
+{'group': 6, 'id': 'train-06', 'rewards': '0 1 1 0', 'mean_reward': 0.5, 'mean_tokens': 152.75, 'loss': 0.6868854761123657, 'grad_norm': 16.36935806274414, 'optimizer_updates': 3, 'elapsed_seconds': 39.06}
+{'group': 7, 'id': 'train-07', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 156.25, 'loss': None, 'grad_norm': None, 'optimizer_updates': 3, 'elapsed_seconds': 45.53}
+{'group': 8, 'id': 'train-08', 'rewards': '1 1 0 0', 'mean_reward': 0.5, 'mean_tokens': 153.0, 'loss': 0.1185600757598877, 'grad_norm': 34.59746170043945, 'optimizer_updates': 4, 'elapsed_seconds': 52.3}
+{'group': 9, 'id': 'train-09', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 137.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 4, 'elapsed_seconds': 58.08}
+{'group': 10, 'id': 'train-10', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 102.0, 'loss': None, 'grad_norm': None, 'optimizer_updates': 4, 'elapsed_seconds': 62.42}
+{'group': 11, 'id': 'train-11', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 128.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 4, 'elapsed_seconds': 67.58}
+{'group': 12, 'id': 'train-12', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 134.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 4, 'elapsed_seconds': 73.2}
+{'group': 13, 'id': 'train-13', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 109.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 4, 'elapsed_seconds': 78.0}
+{'group': 14, 'id': 'train-14', 'rewards': '1 1 0 1', 'mean_reward': 0.75, 'mean_tokens': 103.75, 'loss': -0.03743791580200195, 'grad_norm': 122.0064926147461, 'optimizer_updates': 5, 'elapsed_seconds': 82.52}
+{'group': 15, 'id': 'train-15', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 125.0, 'loss': None, 'grad_norm': None, 'optimizer_updates': 5, 'elapsed_seconds': 87.73}
+{'group': 16, 'id': 'train-16', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 130.0, 'loss': None, 'grad_norm': None, 'optimizer_updates': 5, 'elapsed_seconds': 93.17}
+{'group': 17, 'id': 'train-17', 'rewards': '1 1 1 0', 'mean_reward': 0.75, 'mean_tokens': 110.75, 'loss': -2.0540499687194824, 'grad_norm': 43.57781982421875, 'optimizer_updates': 6, 'elapsed_seconds': 98.78}
+{'group': 18, 'id': 'train-18', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 87.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 6, 'elapsed_seconds': 102.52}
+{'group': 19, 'id': 'train-19', 'rewards': '0 1 1 1', 'mean_reward': 0.75, 'mean_tokens': 100.5, 'loss': -0.720672607421875, 'grad_norm': 70.68045043945312, 'optimizer_updates': 7, 'elapsed_seconds': 106.8}
+{'group': 20, 'id': 'train-20', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 109.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 7, 'elapsed_seconds': 112.12}
+{'group': 21, 'id': 'train-21', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 107.0, 'loss': None, 'grad_norm': None, 'optimizer_updates': 7, 'elapsed_seconds': 117.67}
+{'group': 22, 'id': 'train-22', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 85.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 7, 'elapsed_seconds': 121.59}
+{'group': 23, 'id': 'train-23', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 117.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 7, 'elapsed_seconds': 126.58}
+{'group': 24, 'id': 'train-24', 'rewards': '0 1 1 1', 'mean_reward': 0.75, 'mean_tokens': 111.5, 'loss': -0.5103943347930908, 'grad_norm': 32.993385314941406, 'optimizer_updates': 8, 'elapsed_seconds': 132.03}
+{'group': 25, 'id': 'train-25', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 117.25, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 137.31}
+{'group': 26, 'id': 'train-26', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 57.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 139.61}
+{'group': 27, 'id': 'train-27', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 107.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 144.77}
+{'group': 28, 'id': 'train-28', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 96.75, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 149.98}
+{'group': 29, 'id': 'train-29', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 99.25, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 155.05}
+{'group': 30, 'id': 'train-30', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 69.5, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 158.87}
+{'group': 31, 'id': 'train-31', 'rewards': '1 1 1 1', 'mean_reward': 1.0, 'mean_tokens': 109.25, 'loss': None, 'grad_norm': None, 'optimizer_updates': 8, 'elapsed_seconds': 164.16}
+{'group': 32, 'id': 'train-32', 'rewards': '0 0 0 1', 'mean_reward': 0.25, 'mean_tokens': 99.0, 'loss': 0.6726012229919434, 'grad_norm': 30.43105125427246, 'optimizer_updates': 9, 'elapsed_seconds': 169.28}
+{
+  "seed": 17,
+  "groups": 32,
+  "optimizer_updates": 9,
+  "stop_reason": "group_limit",
+  "elapsed_seconds": 173.94,
+  "peak_allocated_mib": 3749.8,
+  "
+}
+FIDAN IMANOVA 12/1 7:06:11AM
+(ML) PS D:\RLVR> python rlvr_lab.py smoke
+W1201 10:53:32.264000 15020 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 311/311 [00:00<00:00, 471.63it/s]
+GPU: NVIDIA GeForce RTX 5060
+One batch of 4: 160 decode rounds in 5.92s (27.0 rounds/s).
+Solve for x. (3x - 9) / 2 = x + 37. Gold: 83
+reward=0 logp=-7.311 text='We are given the equation:\n\n$$\n\\frac{3x - 9}{2} = x + 37\n$$\n\n### Step 1: Eliminate the denominator\n\nMultiply both sides of the equation by 2 to eliminate the fraction:\n\n$$\n2 \\cdot \\frac{3x - 9}{2} = 2(x + 37)\n$$\n\nSimplify:\n\n$$\n3x - 9 = 2x + 74\n$$\n\n### Step 2: Solve for $ x $\n\nSubtract $ 2x $ from both sides:\n\n$$\n3x - 2x - 9 = 74\n$$\n\n$$\nx - 9 = 74\n$$\n\nAdd 9 to both sides:\n\n$$'
+reward=0 logp=-7.028 text='We are given the equation:\n\n$$\n\\frac{3x - 9}{2} = x + 37\n$$\n\n### Step 1: Eliminate the denominator\n\nMultiply both sides of the equation by 2 to eliminate the fraction:\n\n$$\n2 \\cdot \\frac{3x - 9}{2} = 2(x + 37)\n$$\n\n$$\n3x - 9 = 2x + 74\n$$\n\n### Step 2: Solve for $ x $\n\nSubtract $ 2x $ from both sides:\n\n$$\n3x - 2x - 9 = 74\n$$\n\n$$\nx - 9 = 74\n$$\n\nAdd 9 to both sides:\n\n$$\nx ='
+reward=1 logp=-5.559 text='We are given the equation:\n\n$$\n\\frac{3x - 9}{2} = x + 37\n$$\n\n### Step 1: Eliminate the denominator\n\nMultiply both sides by 2:\n\n$$\n3x - 9 = 2x + 74\n$$\n\n### Step 2: Solve for $x$\n\nSubtract $2x$ from both sides:\n\n$$\nx - 9 = 74\n$$\n\nAdd 9 to both sides:\n\n$$\nx = 83\n$$\n\n### Final Answer:\n\n$$\n\\boxed{83}\n$$'
+reward=0 logp=-6.957 text='We are given the equation:\n\n$$\n\\frac{3x - 9}{2} = x + 37\n$$\n\n### Step 1: Eliminate the denominator by multiplying both sides by 2\n\n$$\n2 \\cdot \\frac{3x - 9}{2} = 2(x + 37)\n$$\n\n$$\n3x - 9 = 2x + 74\n$$\n\n### Step 2: Subtract $2x$ from both sides\n\n$$\n3x - 2x - 9 = 74\n$$\n\n$$\nx - 9 = 74\n$$\n\n### Step 3: Add 9 to both sides\n\n$$\nx = 74 + 9 = 8'
+
+FIDAN IMANOVA 12/1 7:06:26AM
+(ML) PS D:\RLVR> python compare.py
+W1201 10:54:58.303000 11148 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Local: http://127.0.0.1:54941/
+127.0.0.1 - - [01/Dec/2026 10:54:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 10:54:59] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 10:54:59] code 404, message Not Found
+127.0.0.1 - - [01/Dec/2026 10:54:59] "GET /favicon.ico HTTP/1.1" 404 -
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 311/311 [00:01<00:00, 218.35it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+127.0.0.1 - - [01/Dec/2026 10:55:45] "POST /api/compare HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 10:58:25] "POST /api/compare HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 10:58:58] "POST /api/compare HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 10:59:16] "POST /api/compare HTTP/1.1" 200 -
+
+FIDAN IMANOVA 12/1 7:08:22AM
+(base) PS D:\RLVR> & "C:\ProgramData\anaconda3\envs\ml\python.exe" -X utf8 -B -u rlvr_lab.py eval 
+W1201 11:04:59.279000 7116 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 311/311 [00:00<00:00, 524.20it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Before: 8/16 correct, 8/16 parseable boxed integers
+After : 16/16 correct, 16/16 parseable boxed integers
+
